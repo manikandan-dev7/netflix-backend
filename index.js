@@ -13,6 +13,14 @@ const users = [
     email: 'abc@gmail.com',
     password: '123',
   },
+  {
+    email: 'netflix@gmail.com',
+    password: '1234',
+  },
+  {
+    email: 'mani@gmail.com',
+    password: '1221',
+  },
 ];
 
 app.post('/login', (req, res) => {
